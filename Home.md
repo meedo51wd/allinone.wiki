@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta http-equiv="content-type" content="text/html" />
@@ -18,7 +17,7 @@ background-color: #367;
 
 <body dir="rtl">
 <div class="container">
-<header>
+<header dir="rtl">
 <h1>Welcome to the allinone wiki!</h1>
 </header>
 
